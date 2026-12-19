@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#10131b" />
+  <meta name="description" content="Explore cameras and everyday tech picks at CameraBD. Compare product highlights and visit Star Tech for the latest price and availability." />
+  <meta property="og:title" content="CameraBD — Cameras & Tech" />
+  <meta property="og:description" content="Find your next camera. Explore selected tech products and check the latest offer at Star Tech." />
+  <meta property="og:type" content="website" />
+  <title>CameraBD — Cameras & Tech</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="products.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="topline">
+    <p>Curated tech picks for creators, explorers & everyday life</p>
+    <a href="#products">Explore products <span aria-hidden="true">↗</span></a>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="CameraBD home">
+      <span class="brand-mark"><span></span><span></span><span></span></span>
+      <span class="brand-name">CAMERA<span>BD</span></span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#products">Cameras</a>
+      <a href="#why-us">Why CameraBD</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <a class="header-cta" href="#products">Browse products <span aria-hidden="true">↗</span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEXT SHOT STARTS HERE</div>
+        <h1>Make every<br /><em>moment</em> count.</h1>
+        <p class="hero-description">Discover cameras and useful tech selected for creators, travellers and curious minds. Find the gear that fits your next idea.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#products">Explore cameras <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#about">How it works <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-meta">
+          <div class="meta-item"><strong>03</strong><span>Featured picks</span></div>
+          <div class="meta-divider"></div>
+          <div class="meta-item"><strong>BD</strong><span>Bangladesh-focused</span></div>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="Featured Sony camera">
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="art-glow"></div>
+        <div class="art-label label-top"><span class="label-line"></span> CREATOR ESSENTIALS</div>
+        <div class="hero-camera-wrap">
+          <img class="hero-camera" src="https://cdnbase.comfy.ua/media/catalog/product/z/v/zv-e10_black_9_.jpg" alt="Sony ZV-E10 camera with 16–50mm lens" />
+        </div>
+        <div class="art-caption"><span class="caption-kicker">FEATURED CAMERA</span><strong>Sony ZV-E10</strong><span>4K Vlogging Camera</span></div>
+        <div class="floating-tag"><span class="tag-icon">✦</span><span>Find your<br />creative angle</span></div>
+      </div>
+      <div class="hero-bottom-note"><span>01 / 03</span><span class="note-line"></span><span>CAMERA COLLECTION</span></div>
+    </section>
+
+    <section class="value-strip" id="why-us" aria-label="Store highlights">
+      <div class="value-item"><span class="value-icon">◎</span><div><strong>Curated picks</strong><small>Useful products, clearly presented</small></div></div>
+      <div class="value-item"><span class="value-icon">↗</span><div><strong>Trusted store links</strong><small>Visit Star Tech to check each offer</small></div></div>
+      <div class="value-item"><span class="value-icon">৳</span><div><strong>Prices in BDT</strong><small>Bangladesh-friendly price display</small></div></div>
+    </section>
+
+    <section class="products-section section-pad" id="products">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow dark-eyebrow"><span class="eyebrow-dot"></span> THE STARTING LINEUP</div>
+          <h2>Gear worth<br /><em>a closer look.</em></h2>
+        </div>
+        <p class="section-intro">A few camera picks to get things started. Compare the highlights, then visit Star Tech for the latest price, stock status and full specifications.</p>
+      </div>
+
+      <div class="catalog-toolbar">
+        <div class="filter-group" id="filter-group" aria-label="Filter products">
+          <button class="filter-chip active" data-filter="all" type="button">All products <span>03</span></button>
+          <button class="filter-chip" data-filter="vlogging" type="button">Vlogging</button>
+          <button class="filter-chip" data-filter="action" type="button">Action cameras</button>
+        </div>
+        <label class="search-box" for="product-search">
+          <span aria-hidden="true">⌕</span>
+          <input id="product-search" type="search" placeholder="Search cameras..." autocomplete="off" />
+          <kbd>/</kbd>
+        </label>
+      </div>
+
+      <div class="product-count-row"><span id="result-count">Showing 3 products</span><span class="sort-label">FEATURED COLLECTION <span>✳</span></span></div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <span class="empty-icon">⌕</span>
+        <h3>No products found</h3>
+        <p>Try another search term or choose a different category.</p>
+        <button class="button button-dark" id="reset-filters" type="button">Show all products</button>
+      </div>
+      <p class="price-note">Prices are shown as a reference and may change. Always confirm the current price and availability on Star Tech before purchasing.</p>
+    </section>
+
+    <section class="feature-band">
+      <div class="feature-band-inner">
+        <div class="feature-mark">CB<span>✳</span></div>
+        <div class="feature-copy"><span class="eyebrow">FOR YOUR NEXT BIG IDEA</span><h2>Good gear.<br /><em>Better stories.</em></h2></div>
+        <p>From your first vlog to your next adventure, find a camera that helps you capture more of what matters.</p>
+        <a href="#products" class="round-arrow" aria-label="Browse cameras">↗</a>
+      </div>
+    </section>
+
+    <section class="about-section section-pad" id="about">
+      <div class="about-heading">
+        <div class="eyebrow dark-eyebrow"><span class="eyebrow-dot"></span> A SIMPLE WAY TO SHOP</div>
+        <h2>Browse here.<br /><em>Buy there.</em></h2>
+      </div>
+      <div class="about-content">
+        <p>CameraBD is a product-discovery page for cameras and electronics. We make it easier to explore selected products in one place, with clear highlights and direct links to the retailer.</p>
+        <div class="steps">
+          <div class="step"><span>01</span><div><strong>Explore</strong><small>Browse the product collection and key features.</small></div></div>
+          <div class="step"><span>02</span><div><strong>Check details</strong><small>Open the Star Tech listing for updated information.</small></div></div>
+          <div class="step"><span>03</span><div><strong>Purchase securely</strong><small>Complete your order directly on the retailer's website.</small></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <a class="brand footer-brand" href="#home" aria-label="CameraBD home">
+        <span class="brand-mark"><span></span><span></span><span></span></span>
+        <span class="brand-name">CAMERA<span>BD</span></span>
+      </a>
+      <p>Discover your next piece of tech.<br />Make the most of every moment.</p>
+      <a class="footer-top" href="#home">Back to top ↑</a>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> CameraBD. All rights reserved.</span><span>Independent product discovery · Bangladesh</span></div>
+    <p class="affiliate-disclosure">Affiliate disclosure: Some links on this website are affiliate links. We may earn a commission if you make a qualifying purchase through them, at no extra cost to you. Product prices, availability and terms are determined by Star Tech.</p>
+  </footer>
+</body>
+</html>
