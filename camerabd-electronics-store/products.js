@@ -51,5 +51,51 @@ const PRODUCTS = [
     description: "A compact action camera for outdoor footage, travel and everyday adventures.",
     highlights: ["5K video at 30fps", "4K up to 60fps", "Wi-Fi connectivity", "Water-resistant camera housing"],
     link: "https://www.startech.com.bd/ausek-at-m44r-action-camera?tracking=6b066aeadaa89"
+  },
+
+  {
+    id: "ausek-ac-wd08-b",
+    name: "Ausek AC-WD08-B 5K Digital Camera",
+    brand: "AUSEK",
+    category: "vlogging",
+    categoryLabel: "Digital vlogging camera",
+    price: 0,
+    previousPrice: 0,
+    badge: "NEW ARRIVAL",
+    image: "assets/images/ausek-ac-wd08-b.jpg",
+    imageAlt: "Ausek AC-WD08-B 5K digital camera",
+    description: "A 5K digital camera designed for photography and content creation.",
+    highlights: ["5K video recording", "Digital zoom", "Flip screen"],
+    link: "https://www.startech.com.bd/ausek-ac-wd08-b-5k-digital-camera?tracking=6b066aeadaa89"
+  },
+  {
+    id: "sjcam-zv200",
+    name: "SJCAM ZV200 80MP 5K Digital Camera",
+    brand: "SJCAM",
+    category: "vlogging",
+    categoryLabel: "Digital vlogging camera",
+    price: 0,
+    previousPrice: 0,
+    badge: "NEW ARRIVAL",
+    image: "assets/images/sjcam-zv200.jpg",
+    imageAlt: "SJCAM ZV200 80MP digital camera",
+    description: "A 5K digital camera designed for photography and video creation.",
+    highlights: ["80MP image resolution", "5K video recording", "16x digital zoom", "6-axis stabilization"],
+    link: "https://www.startech.com.bd/sjcam-zv200-80mp-digital-camera?tracking=6b066aeadaa89"
+  },
+  {
+    id: "yanmai-gf8",
+    name: "Yanmai GF8 Wireless Microphone",
+    brand: "YANMAI",
+    category: "accessories",
+    categoryLabel: "Wireless microphone",
+    price: 0,
+    previousPrice: 0,
+    badge: "NEW ARRIVAL",
+    image: "assets/images/yanmai-gf8.jpg",
+    imageAlt: "Yanmai GF8 wireless microphone",
+    description: "A wireless microphone designed for recording clear audio during content creation.",
+    highlights: ["Wireless connectivity", "Type-C receiver", "Omnidirectional microphone"],
+    link: "https://www.startech.com.bd/yanmai-gf8-wireless-microphone?tracking=6b066aeadaa89"
   }
 ];
